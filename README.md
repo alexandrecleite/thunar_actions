@@ -1,4 +1,4 @@
-# Minhas Ações Personalizadas no Thunar (Custom Actions)
+# Minhas Custom Actions do Thunar
 
 O **Thunar** (gerenciador de arquivos padrão do ambiente XFCE) permite adicionar comandos extras ao menu de contexto (botão direito do mouse).      
 Essas são as chamadas **Ações Personalizadas** (*Custom Actions*), que possibilitam automatizar tarefas repetitivas usando comandos de terminal ou scripts próprios.   
