@@ -6,6 +6,10 @@ Aqui estão as ações (e scripts correspondentes) que eu criei, para meu uso pe
 
 ---
 
+<p align=center>
+<img width="502" height="682" alt="janela_de_acoes" src="https://github.com/user-attachments/assets/863b2516-7d4b-4e2e-9dee-ba456dc11086" />
+</p>
+
 ## Sumário
 
 * [Instalação Rápida dos Scripts](#instalação-rápida-dos-scripts)
