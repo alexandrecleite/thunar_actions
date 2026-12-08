@@ -134,7 +134,7 @@ Todas as ações abaixo estão agrupadas no submenu `=== Ações Personalizadas 
 * **Dependências:** `libimage-exiftool-perl` (`exiftool`), `zenity`.
 
 <p align=center>
-<img width="501" height="301" alt="resultados_;exiftool" src="https://github.com/user-attachments/assets/e2c590b3-0036-4ba8-ac5a-5c1dfb9fc04e" />
+<img width="601" height="401" alt="resultados_;exiftool" src="https://github.com/user-attachments/assets/e2c590b3-0036-4ba8-ac5a-5c1dfb9fc04e" />
 </p>
 
 ### 6. MediaInfo
