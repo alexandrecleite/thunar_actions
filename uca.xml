@@ -1,0 +1,388 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<actions>
+<action>
+	<icon>stock_folder-copy</icon>
+	<name>Copiar Para..</name>
+	<submenu>=== Ações Personalizadas ===</submenu>
+	<command>cp -r %F &quot;$(zenity --file-selection --directory)&quot;</command>
+	<description>Copiar este item para...</description>
+	<range></range>
+	<patterns>*</patterns>
+	<startup-notify/>
+	<directories/>
+	<audio-files/>
+	<image-files/>
+	<other-files/>
+	<text-files/>
+	<video-files/>
+</action>
+<action>
+	<icon>stock_folder-move</icon>
+	<name>Mover Para...</name>
+	<submenu>=== Ações Personalizadas ===</submenu>
+	<command>mv %F &quot;$(zenity --file-selection --directory)&quot;</command>
+	<description>Mover este item</description>
+	<range></range>
+	<patterns>*</patterns>
+	<startup-notify/>
+	<directories/>
+	<audio-files/>
+	<image-files/>
+	<other-files/>
+	<text-files/>
+	<video-files/>
+</action>
+<action>
+	<icon>document-send</icon>
+	<name>Enviar via Pairdrop...</name>
+	<submenu>=== Ações Personalizadas ===</submenu>
+	<command>$HOME/Scripts/pairdrop %f</command>
+	<description>Enviar para outros dispositivos.</description>
+	<range>*</range>
+	<patterns>*</patterns>
+	<audio-files/>
+	<image-files/>
+	<other-files/>
+	<text-files/>
+	<video-files/>
+</action>
+<action>
+	<icon>preferences-devices-printer</icon>
+	<name>Imprimir</name>
+	<submenu>=== Ações Personalizadas ===</submenu>
+	<command>$HOME/Scripts/imprimir_thunar.sh %F</command>
+	<description>Envia arquivo direto para a impressora.</description>
+	<range>*</range>
+	<patterns>*.pdf;*.ps;*.jpg;*.jpeg;*.png;*.gif;*.txt;*.docx;*.doc;*.xlsx;*.xls;*.pptx;*.ppt;*.odt;*.ods;*.odp</patterns>
+	<image-files/>
+	<other-files/>
+	<text-files/>
+</action>
+<action>
+	<icon>folder-text</icon>
+	<name>Exiftool - Metadados</name>
+	<submenu>=== Ações Personalizadas ===</submenu>
+	<command>exiftool -a %f | zenity --width=1000 --height=600  --text-info --title=&quot;Informações sobre %n&quot;</command>
+	<description>Mostrar metadados do arquivo.</description>
+	<range>*</range>
+	<patterns>*</patterns>
+	<audio-files/>
+	<image-files/>
+	<other-files/>
+	<text-files/>
+	<video-files/>
+</action>
+<action>
+	<icon>mediainfo</icon>
+	<name>MediaInfo</name>
+	<submenu>=== Ações Personalizadas ===</submenu>
+	<command>/usr/bin/mediainfo-gui %f</command>
+	<description>Informações sobre mídias.</description>
+	<range>*</range>
+	<patterns>*</patterns>
+	<audio-files/>
+	<video-files/>
+</action>
+<action>
+	<icon>hwinfo</icon>
+	<name>Informações de Imagens</name>
+	<submenu>=== Ações Personalizadas ===</submenu>
+	<command>$HOME/Scripts/identify_imgs.sh %N</command>
+	<description>Mostra informações das imagens selecionadas.</description>
+	<range>*</range>
+	<patterns>*</patterns>
+	<image-files/>
+</action>
+<action>
+	<icon>preferences-system-search</icon>
+	<name>Busca avançada de textos</name>
+	<submenu>=== Ações Personalizadas ===</submenu>
+	<command>$HOME/Scripts/busca_rga.sh %F</command>
+	<description>Busca textos em variados tipos de arquivos.</description>
+	<range>*</range>
+	<patterns>*</patterns>
+	<directories/>
+	<audio-files/>
+	<image-files/>
+	<other-files/>
+	<text-files/>
+	<video-files/>
+</action>
+<action>
+	<icon>meld</icon>
+	<name>Comparar</name>
+	<submenu>=== Ações Personalizadas ===</submenu>
+	<command>meld %F</command>
+	<description>Compara selecionados</description>
+	<range>2-3</range>
+	<patterns>*</patterns>
+	<directories/>
+	<other-files/>
+	<text-files/>
+</action>
+<action>
+	<icon>cab_view</icon>
+	<name>Head / Tail</name>
+	<submenu>=== Ações Personalizadas ===</submenu>
+	<command>bash -c &apos;opcao=$(zenity --list --radiolist --title=&quot;Escolha o Comando&quot; --column=&quot;Marcar&quot; --column=&quot;Opção&quot; TRUE &quot;head (Início)&quot; FALSE &quot;tail (Final)&quot; --width=300 --height=200); if [ &quot;$opcao&quot; = &quot;head (Início)&quot; ]; then resultado=$(head -n 20 &quot;$1&quot;); else resultado=$(tail -n 20 &quot;$1&quot;); fi; echo &quot;$resultado&quot; | zenity --text-info --title=&quot;Resultado de $opcao&quot; --width=1000 --height=600 --font=&quot;Monospace 10&quot;&apos; bash %f</command>
+	<description>Executa o comando head ou comando tail no arquivo.</description>
+	<range>*</range>
+	<patterns>*</patterns>
+	<other-files/>
+	<text-files/>
+</action>
+<action>
+	<icon>text-x-markdown</icon>
+	<name>Markdown para Texto</name>
+	<submenu>=== Ações Personalizadas ===</submenu>
+	<command>$HOME/Scripts/md2txt.sh %F</command>
+	<description>Converte arquivos markdown para texto puro.</description>
+	<range>*</range>
+	<patterns>*.md;*.markdown</patterns>
+	<text-files/>
+</action>
+<action>
+	<icon>insert-image</icon>
+	<name>Converter Formato da Imagem</name>
+	<submenu>=== Ações Personalizadas ===</submenu>
+	<command>$HOME/Scripts/img_convert.sh %F</command>
+	<description>Converte Imagem para outro formato a escolher.</description>
+	<range>*</range>
+	<patterns>*</patterns>
+	<image-files/>
+</action>
+<action>
+	<icon>folder-sound</icon>
+	<name>Ver Tags MP3</name>
+	<submenu>=== Ações Personalizadas ===</submenu>
+	<command>$HOME/Scripts/ver_tags_mp3.sh %F</command>
+	<description>Ve as Tags de arquivos MP3.</description>
+	<range>*</range>
+	<patterns>*.mp3;*.MP3</patterns>
+	<audio-files/>
+</action>
+<action>
+	<icon>4kyoutubetomp3</icon>
+	<name>Adicionar Tags MP3</name>
+	<submenu>=== Ações Personalizadas ===</submenu>
+	<command>$HOME/Scripts/mp3tag.sh %F</command>
+	<description>Adiciona ou atualiza astags de um arquivo MP3.</description>
+	<range>*</range>
+	<patterns>*.mp3;*.MP3</patterns>
+	<audio-files/>
+</action>
+<action>
+	<icon>folder-text</icon>
+	<name>Baixar legendas</name>
+	<submenu>=== Ações Personalizadas ===</submenu>
+	<command>$HOME/Scripts/OpenSubtitlesDownload.py %n</command>
+	<description>Baixa legenda da midia selecionada</description>
+	<range>*</range>
+	<patterns>*</patterns>
+	<video-files/>
+</action>
+<action>
+	<icon>format-indent-more</icon>
+	<name>Adicionar legenda (Softsub)</name>
+	<submenu>=== Ações Personalizadas ===</submenu>
+	<command>$HOME/Scripts/add_legenda.sh %f</command>
+	<description>Adiciona legenda sem recodificar o vídeo.</description>
+	<range>*</range>
+	<patterns>*</patterns>
+	<video-files/>
+</action>
+<action>
+	<icon>format-indent-less</icon>
+	<name>Extrair Audio ou Legendas</name>
+	<submenu>=== Ações Personalizadas ===</submenu>
+	<command>$HOME/Scripts/stream_extractor.sh %F</command>
+	<description>Extrai Audio ou Legendas de arquivos de video.</description>
+	<range>*</range>
+	<patterns>*</patterns>
+	<video-files/>
+</action>
+<action>
+	<icon>io.elementary.code</icon>
+	<name>Codificação  8859-1 &gt; UTF-8</name>
+	<submenu>=== Ações Personalizadas ===</submenu>
+	<command>iconv -f ISO-8859-1 -t UTF-8 %f &gt; %f.utf8</command>
+	<description>Converte codificação de 8859-1 para UTF-8.</description>
+	<range>*</range>
+	<patterns>*.txt;*.srt;*.doc;*.log</patterns>
+	<other-files/>
+	<text-files/>
+</action>
+<action>
+	<icon>insert-text</icon>
+	<name>Fazer OCR</name>
+	<submenu>=== Ações Personalizadas ===</submenu>
+	<command>$HOME/Scripts/extrair_texto_imagem.sh %F</command>
+	<description>Faz reconhecimento de texto em imagens.</description>
+	<range>*</range>
+	<patterns>*.jpg;*.jpeg;*.png;*.bmp;*.tif;*.tiff;*.gif;*.webp;*.pdf</patterns>
+	<image-files/>
+	<other-files/>
+</action>
+<action>
+	<icon>scanner</icon>
+	<name>Ler código de barras</name>
+	<submenu>=== Ações Personalizadas ===</submenu>
+	<command>python3 $HOME/Scripts/barcode_extract.py %f | zenity --text-info --title=&quot;Código Lido&quot; --width=600 --height=400</command>
+	<description>Le código de barras escaneado.</description>
+	<range>*</range>
+	<patterns>*</patterns>
+	<image-files/>
+</action>
+<action>
+	<icon>application-pdf</icon>
+	<name>Processar PDF...</name>
+	<submenu>=== Ações Personalizadas ===</submenu>
+	<command>bash $HOME/Scripts/op_pdfs.sh %f</command>
+	<description>Operações com PDFs.</description>
+	<range>*</range>
+	<patterns>*.pdf;*.PDF</patterns>
+	<other-files/>
+</action>
+<action>
+	<icon>application-pdf</icon>
+	<name>Converter texto para PDF</name>
+	<submenu>=== Ações Personalizadas ===</submenu>
+	<command>libreoffice --headless --convert-to pdf %f --outdir %d</command>
+	<description>Converte o arquivo para PDF.</description>
+	<range>*</range>
+	<patterns>*.txt;*.odt;*.md;*.log</patterns>
+	<other-files/>
+	<text-files/>
+</action>
+<action>
+	<icon>application-pdf</icon>
+	<name>Converter imagem para PDF</name>
+	<submenu>=== Ações Personalizadas ===</submenu>
+	<command>img2pdf %f -o %f.pdf</command>
+	<description>Converte a imagem para PDF.</description>
+	<range>*</range>
+	<patterns>*.jpg;.jpeg;*.tif;*.tiff;*.png;*.jp2;*.j2k</patterns>
+	<image-files/>
+	<other-files/>
+</action>
+<action>
+	<icon>application-pdf</icon>
+	<name>Converter vetor para PDF</name>
+	<submenu>=== Ações Personalizadas ===</submenu>
+	<command>rsvg-convert -f pdf -o %n.pdf %f</command>
+	<description>Converte vetor para PDF.</description>
+	<range>*</range>
+	<patterns>*.svg</patterns>
+	<image-files/>
+	<other-files/>
+</action>
+<action>
+	<icon>application-pdf</icon>
+	<name>Juntar PDFs</name>
+	<submenu>=== Ações Personalizadas ===</submenu>
+	<command>convert %F %n_mesclado.pdf</command>
+	<description>Junta 2 ou mais PDFs em um só.</description>
+	<range>2-99</range>
+	<patterns>*.pdf;*.PDF</patterns>
+	<other-files/>
+</action>
+<action>
+	<icon>accessories-ebook-reader</icon>
+	<name>Converter e-books mobi</name>
+	<submenu>=== Ações Personalizadas ===</submenu>
+	<command>$HOME/Scripts/mobi_convert.sh %F</command>
+	<description>Converte ebooks de mobi para epub ou pdf.</description>
+	<range>*</range>
+	<patterns>*.mobi;*.azw3;*.azw;*.prc</patterns>
+	<other-files/>
+	<text-files/>
+</action>
+<action>
+	<icon>object-rotate-right</icon>
+	<name>Rotacionar imagem 90°</name>
+	<submenu>=== Ações Personalizadas ===</submenu>
+	<command>mogrify -rotate 90 %f</command>
+	<description>Rotaciona a imagem a 90°</description>
+	<range>*</range>
+	<patterns>*</patterns>
+	<image-files/>
+</action>
+<action>
+	<icon>object-rotate-left</icon>
+	<name>Rotacionar imagem 270°</name>
+	<submenu>=== Ações Personalizadas ===</submenu>
+	<command>mogrify -rotate 270 %f</command>
+	<description>Rotaciona a imagem a 270°</description>
+	<range>*</range>
+	<patterns>*</patterns>
+	<image-files/>
+</action>
+<action>
+	<icon>folder-sound</icon>
+	<name>Criar Playlist</name>
+	<submenu>=== Ações Personalizadas ===</submenu>
+	<command>$HOME/Scripts/cria_playlist.sh %N</command>
+	<description>Cria uma Playlist com os arquivos selecionados.</description>
+	<range>2-999999</range>
+	<patterns>*</patterns>
+	<audio-files/>
+	<video-files/>
+</action>
+<action>
+	<icon>drive-harddisk</icon>
+	<name>Uso de disco (Baobab)</name>
+	<submenu>=== Ações Personalizadas ===</submenu>
+	<command>baobab %d</command>
+	<description>Mostra uso do disco pelo dir selecionado</description>
+	<range>*</range>
+	<patterns>*</patterns>
+	<directories/>
+</action>
+<action>
+	<icon>drive-multidisk</icon>
+	<name>Maiores arquivos na pasta</name>
+	<submenu>=== Ações Personalizadas ===</submenu>
+	<command>$HOME/Scripts/maiores_arqs.sh %f</command>
+	<description>Mostra os 20 maiores arquivos da pasta selecionada.</description>
+	<range>*</range>
+	<patterns>*</patterns>
+	<directories/>
+</action>
+<action>
+	<icon>/home/alex/Downloads/Icons/windows_logo.png</icon>
+	<name>Verificar versão do Windows na ISO</name>
+	<submenu>=== Ações Personalizadas ===</submenu>
+	<command>bash -c &apos;wimlib-imagex info %f | zenity --text-info --title=&quot;Informações da ISO&quot; --width=800 --height=500&apos;</command>
+	<description>Utilizar no arquivo install (.wim .esd, .swm) da pasta source.</description>
+	<range>*</range>
+	<patterns>install.wim;install.esd;install.swm</patterns>
+	<other-files/>
+	<text-files/>
+</action>
+<action>
+	<icon>font-viewer</icon>
+	<name>Ver fontes utilizadas</name>
+	<submenu>=== Ações Personalizadas ===</submenu>
+	<command>$HOME/Scripts/fontes_arquivo.sh %F</command>
+	<description>Mostra as fontes utilizadas no arquivo.</description>
+	<range>*</range>
+	<patterns>*.tdraw;*.cdr;*.pdf;*.ai;*.doc;*.docx;*.xls;*.xlsx;*.ppt;*.pptx;*.rtf;*.odt;*.ods;*.odp;*.odg;*.svg;*.html;*.htm;*.css</patterns>
+	<image-files/>
+	<other-files/>
+	<text-files/>
+</action>
+<action>
+	<icon>clamav</icon>
+	<name>Scan no VirusTotal</name>
+	<submenu>=== Ações Personalizadas ===</submenu>
+	<command>$HOME/Scripts/vt_scan.sh %F</command>
+	<description>Escaneia o arquivo no VirusTotal.</description>
+	<range>*</range>
+	<patterns>*</patterns>
+	<audio-files/>
+	<image-files/>
+	<other-files/>
+	<text-files/>
+	<video-files/>
+</action>
+</actions>
