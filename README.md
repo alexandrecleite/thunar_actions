@@ -153,7 +153,7 @@ Todas as ações abaixo estão agrupadas no submenu `=== Ações Personalizadas 
 * **Script utilizado:** `identify_imgs.sh`
 * **Dependências:** `imagemagick` (`identify`), `libimage-exiftool-perl` (`exiftool`), `zenity`.
 
-### 8. Busca avançada de textos
+### 8. Busca avançada de textos - Veja detalhes em: https://github.com/alexandrecleite/busca_rga.sh
 * **Descrição:** Realiza busca de textos dentro de variados tipos de arquivos e diretórios (utilizando ripgrep-all).
 * **Comando:** `$HOME/Scripts/busca_rga.sh %F`
 * **Padrões de arquivo:** `*`
