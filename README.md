@@ -389,7 +389,7 @@ Todas as ações abaixo estão agrupadas no submenu `=== Ações Personalizadas 
 
 ## Script de Instalação de Dependências
 
-**UPDATE: pode baixar o arquivo direto na lista de arquivos acima.**   
+**UPDATE: se preferir, pode baixar o arquivo "instalar_dependencias_thunar.sh" direto na lista de arquivos acima.**   
 
 Para facilitar a configuração em sistemas baseados em Debian/Ubuntu/Linux Mint, utilize o script abaixo (salve como `instalar_dependencias.sh` e execute com `sudo bash instalar_dependencias.sh`) para instalar todos os pacotes e binários necessários:
 
