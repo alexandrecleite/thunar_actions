@@ -8,6 +8,7 @@ Aqui estão as ações (e scripts correspondentes) que eu criei, para meu uso pe
 
 <p align=center>
 <img width="502" height="682" alt="janela_de_acoes" src="https://github.com/user-attachments/assets/863b2516-7d4b-4e2e-9dee-ba456dc11086" />
+<img width="937" height="545" alt="menu_script" src="https://github.com/user-attachments/assets/1f3bdb01-47af-4d45-9c3f-3cc9dd1d17ce" />
 </p>
 
 ## Sumário
