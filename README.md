@@ -171,7 +171,7 @@ Todas as ações abaixo estão agrupadas no submenu `=== Ações Personalizadas 
 * **Dependências:** `ripgrep-all` (`rga`), `ripgrep` (`rg`), `poppler-utils`, `pandoc`, `odt2txt`, `xlsx2csv`, `catdoc`, `ffmpeg`, `zenity`.
 
 <p align=center>
-<img width="602" height="402" alt="resultados_busca" src="https://github.com/user-attachments/assets/b9e739c5-27d3-475d-a567-835aa07e7336" />
+<img width="702" height="502" alt="resultados_busca" src="https://github.com/user-attachments/assets/b9e739c5-27d3-475d-a567-835aa07e7336" />
 </p>
 
 ### 9. Comparar
