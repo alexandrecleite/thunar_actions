@@ -211,12 +211,15 @@ Todas as ações abaixo estão agrupadas no submenu `=== Ações Personalizadas 
 </p>
 
 ### 13. Ver Tags MP3
-* **Descrição:** Exibe as tags (metadados) de arquivos MP3.
+* **Descrição:** Exibe as tags (metadados) de um ou mais arquivos MP3.
 * **Comando:** `$HOME/Scripts/ver_tags_mp3.sh %F`
 * **Padrões de arquivo:** `*.mp3;*.MP3`
 * **Aparece se a seleção contiver:** Arquivos de áudio.
 * **Script utilizado:** `ver_tags_mp3.sh`
 * **Dependências:** `eyed3` (`eyeD3`), `python3-mutagen`, `zenity`.
+<p align=center>
+<img width="802" height="502" alt="ver_tags_mp3" src="https://github.com/user-attachments/assets/c71d3a8a-fd67-4a84-ba6b-254c37b14719" />
+</p>
 
 ### 14. Adicionar Tags MP3
 * **Descrição:** Busca informações na internet (Título, Autor, Ano, etc.) e adiciona ou atualiza as tags no arquivo MP3.
