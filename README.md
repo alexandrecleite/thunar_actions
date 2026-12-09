@@ -139,7 +139,7 @@ Todas as ações abaixo estão agrupadas no submenu `=== Ações Personalizadas 
 * **Dependências:** `libimage-exiftool-perl` (`exiftool`), `zenity`.
 
 <p align=center>
-<img width="601" height="401" alt="resultados_;exiftool" src="https://github.com/user-attachments/assets/e2c590b3-0036-4ba8-ac5a-5c1dfb9fc04e" />
+<img width="702" height="502" alt="resultados_;exiftool" src="https://github.com/user-attachments/assets/e2c590b3-0036-4ba8-ac5a-5c1dfb9fc04e" />
 </p>
 
 ### 6. MediaInfo
@@ -157,6 +157,9 @@ Todas as ações abaixo estão agrupadas no submenu `=== Ações Personalizadas 
 * **Aparece se a seleção contiver:** Imagens.
 * **Script utilizado:** `identify_imgs.sh`
 * **Dependências:** `imagemagick` (`identify`), `libimage-exiftool-perl` (`exiftool`), `zenity`.
+<p align=center>
+<img width="702" height="402" alt="info_imagens" src="https://github.com/user-attachments/assets/6428e611-ffdb-49b7-b129-c2ad866ede6b" />
+</p>
 
 ### 8. Busca avançada de textos
 #### Veja detalhes em: https://github.com/alexandrecleite/busca_rga.sh
@@ -278,7 +281,7 @@ Todas as ações abaixo estão agrupadas no submenu `=== Ações Personalizadas 
 </p>
 
 ### 20. Ler código de barras
-* **Descrição:** Lê códigos de barras e QR Codes presentes em arquivos de imagem e exibe o conteúdo na tela.
+* **Descrição:** Lê códigos de barras e QR Codes presentes em arquivos de imagem, exibe o conteúdo na tela e copia para o clipboard.
 * **Comando:** `python3 $HOME/Scripts/barcode_extract.py %f | zenity --text-info --title="Código Lido" --width=600 --height=400`
 * **Padrões de arquivo:** `*`
 * **Aparece se a seleção contiver:** Imagens.
