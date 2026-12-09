@@ -223,6 +223,10 @@ Todas as ações abaixo estão agrupadas no submenu `=== Ações Personalizadas 
 * **Script utilizado:** `mp3tag.sh`
 * **Dependências:** `eyed3` (`eyeD3`), `libchromaprint-tools`, `python3-mutagen`, `curl`, `jq`, `zenity`.
 
+<p align=center>
+<img width="702" height="502" alt="add_tags_mp3" src="https://github.com/user-attachments/assets/99e0da14-5d61-4558-91f8-99eb4f69bb7d" />
+</p>
+
 ### 15. Baixar legendas
 * **Descrição:** Busca e baixa legendas no OpenSubtitles para o arquivo de vídeo selecionado.
 * **Comando:** `$HOME/Scripts/OpenSubtitlesDownload.py %n`
@@ -238,6 +242,8 @@ Todas as ações abaixo estão agrupadas no submenu `=== Ações Personalizadas 
 * **Aparece se a seleção contiver:** Vídeos.
 * **Script utilizado:** `add_legenda.sh`
 * **Dependências:** `ffmpeg`, `zenity`.
+<p align=center>
+
 
 ### 17. Extrair Audio ou Legendas
 * **Descrição:** Extrai apenas a faixa de áudio ou de legenda de arquivos de vídeo.
@@ -246,6 +252,10 @@ Todas as ações abaixo estão agrupadas no submenu `=== Ações Personalizadas 
 * **Aparece se a seleção contiver:** Vídeos.
 * **Script utilizado:** `stream_extractor.sh`
 * **Dependências:** `ffmpeg`, `zenity`.
+
+<p align=center>
+<img width="702" height="402" alt="stream_extractor" src="https://github.com/user-attachments/assets/ef7011d9-d7af-4287-a477-fe2d30f1306b" />
+</p>
 
 ### 18. Codificação  8859-1 > UTF-8
 * **Descrição:** Corrige problemas de acentuação em legendas e textos antigos convertendo a codificação de ISO-8859-1 para UTF-8.
@@ -263,6 +273,10 @@ Todas as ações abaixo estão agrupadas no submenu `=== Ações Personalizadas 
 * **Script utilizado:** `extrair_texto_imagem.sh`
 * **Dependências:** `indra-ocr` (via `pipx`), `tesseract-ocr`, `tesseract-ocr-por`, `poppler-utils`, `xclip`, `zenity`.
 
+<p align=center>
+<img width="502" height="689" alt="fazer_OCR" src="https://github.com/user-attachments/assets/2cd04ae9-df98-405d-b145-ea62917e11a5" />
+</p>
+
 ### 20. Ler código de barras
 * **Descrição:** Lê códigos de barras e QR Codes presentes em arquivos de imagem e exibe o conteúdo na tela.
 * **Comando:** `python3 $HOME/Scripts/barcode_extract.py %f | zenity --text-info --title="Código Lido" --width=600 --height=400`
@@ -270,6 +284,13 @@ Todas as ações abaixo estão agrupadas no submenu `=== Ações Personalizadas 
 * **Aparece se a seleção contiver:** Imagens.
 * **Script utilizado:** `barcode_extract.py`
 * **Dependências:** `python3-pil`, `python3-pyzbar`, `zbar-tools`, `zenity`.
+
+<p align=center>
+<img width="250" height="72" alt="QRCodeBarcode" src="https://github.com/user-attachments/assets/38991999-6df4-456f-8026-8d0e20f84d60" />
+</p>
+<p align=center>
+<img width="602" height="402" alt="ler_barcodes" src="https://github.com/user-attachments/assets/6ec5fd60-5dda-4767-86f5-ba8f76278da1" />
+</p>
 
 ### 21. Processar PDF...
 * **Descrição:** Abre um menu de operações para PDFs (converter para PNG/JPG, comprimir ou remover senha).
@@ -347,6 +368,10 @@ Todas as ações abaixo estão agrupadas no submenu `=== Ações Personalizadas 
 * **Script utilizado:** `cria_playlist.sh`
 * **Dependências:** `zenity`, `coreutils`.
 
+<p align=center>
+<img width="306" height="251" alt="criar_playlist" src="https://github.com/user-attachments/assets/25eb95ad-5ab9-4227-88a7-6650aab1ffa9" />
+</p>
+
 ### 30. Uso de disco (Baobab)
 * **Descrição:** Abre o analisador de uso de disco Baobab na pasta selecionada.
 * **Comando:** `baobab %d`
@@ -363,6 +388,10 @@ Todas as ações abaixo estão agrupadas no submenu `=== Ações Personalizadas 
 * **Script utilizado:** `maiores_arqs.sh`
 * **Dependências:** `coreutils` (`du`, `sort`, `head`), `zenity`.
 
+<p align=center>
+<img width="752" height="502" alt="maiores_arqs" src="https://github.com/user-attachments/assets/c15b6833-218f-44c9-9abc-6cec5eaeff3e" />
+</p>
+
 ### 32. Verificar versão do Windows na ISO
 * **Descrição:** Lê os arquivos de imagem de instalação do Windows (`install.wim`, `install.esd`, `install.swm`) e exibe quais edições/versões estão contidas neles.
 * **Comando:** `bash -c 'wimlib-imagex info %f | zenity --text-info --title="Informações da ISO" --width=800 --height=500'`
@@ -371,6 +400,10 @@ Todas as ações abaixo estão agrupadas no submenu `=== Ações Personalizadas 
 * **Script utilizado:** Nenhum.
 * **Dependências:** `wimtools` (`wimlib-imagex`), `zenity`.
 
+<p align=center>
+<img width="802" height="660" alt="verificar_iso" src="https://github.com/user-attachments/assets/58a22d8e-075f-4b46-94f9-8cc34c43ae46" />
+</p>
+
 ### 33. Ver fontes utilizadas
 * **Descrição:** Extrai e mostra as fontes utilizadas dentro de arquivos gráficos e documentos (CorelDraw, TraceDraw, PDF, Illustrator, Office, SVG, HTML/CSS).
 * **Comando:** `$HOME/Scripts/fontes_arquivo.sh %F`
@@ -378,6 +411,10 @@ Todas as ações abaixo estão agrupadas no submenu `=== Ações Personalizadas 
 * **Aparece se a seleção contiver:** Imagens, Arquivos de texto e Outros arquivos.
 * **Script utilizado:** `fontes_arquivo.sh`
 * **Dependências:** `poppler-utils` (`pdffonts`), `libcdr-tools` (`cdr2xhtml`), `fontconfig` (`fc-list`), `unzip`, `zenity`.
+
+<p align=center>
+<img width="602" height="402" alt="ver_fontes" src="https://github.com/user-attachments/assets/3e69336f-5e03-4681-9e1c-9a535731ffb0" />
+</p>
 
 ### 34. Scan no VirusTotal
 * **Descrição:** Envia o arquivo selecionado para análise de malware na API/site do VirusTotal.
