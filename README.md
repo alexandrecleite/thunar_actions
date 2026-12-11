@@ -3,6 +3,7 @@
 O **Thunar** (gerenciador de arquivos padrão do ambiente XFCE) permite adicionar comandos extras ao menu de contexto (botão direito do mouse).      
 Essas são as chamadas **Ações Personalizadas** (*Custom Actions*), que possibilitam automatizar tarefas repetitivas usando comandos de terminal ou scripts próprios.   
 Aqui estão as ações (e scripts correspondentes) que eu criei, para meu uso pessoal, mas que podem ser úteis para outras pessoas, então resolvi compartilhá-las.   
+Fiquem a vontade para modificarem e utilizarem como quiserem. Só peço que citem a fonte.
 
 ---
 
